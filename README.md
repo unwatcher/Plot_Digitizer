@@ -1,14 +1,17 @@
 # PlotDigitizer
 
-**Offline plot digitizer for PXRD, Raman and infrared spectroscopy.**
+**[Try PlotDigitizer online](https://digitizer.unwatcher.cloud/)** · Free beta · No installation or sign-in required
 
 [![Regression checks](https://github.com/unwatcher/Plot_Digitizer/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/unwatcher/Plot_Digitizer/actions/workflows/tests.yml)
 [![License: BSD 3-Clause](https://img.shields.io/badge/License-BSD_3--Clause-blue.svg)](LICENSE)
 
-Recover curves from scientific plot images and export **CSV, JSON or
+Recover curves from PXRD, Raman and infrared plots and export **CSV, JSON or
 HighScore-compatible XRDML**. Review automatic axis calibration and curve
 extraction in the desktop app, or connect the same engine to scripts through
-the **local REST API**. No account, cloud upload or API key is needed.
+the **local REST API**.
+
+The web app sends images to the server for processing. For confidential
+figures, use the offline desktop app or local API.
 
 **[Download Windows preview](https://github.com/unwatcher/Plot_Digitizer/releases/download/v0.3.0-preview.1/PlotDigitizer-0.3.0-preview.1-ready-win64.zip)**
 · [Download options](#windows-downloads)
