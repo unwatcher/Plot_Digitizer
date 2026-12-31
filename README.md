@@ -134,11 +134,22 @@ fails, an installed Tesseract on PATH is used. macOS and Linux need Tesseract fo
 | OCR misses or misreads labels | Edit tick/value rows, click the correct ticks, or calibrate both axes manually. |
 | IR/Raman axis changes scale along the plot | Use one consistent scale interval at a time. Calibrate and export each interval separately before changing calibration, then combine the reviewed segments externally. |
 
-Use **Reject Points in Box** to remove incorrect points from the active dataset;
-Ctrl+Z restores the last rejection. Linear, logarithmic and decreasing axes are
-supported. A single global fit cannot represent a broken or piecewise axis.
+Linear, logarithmic and decreasing axes are supported. A single global fit
+cannot represent a broken or piecewise axis.
 Calibration is shared across datasets in the current window. Stacked-curve
 offsets are retained as displayed and should be interpreted explicitly.
+
+### Desktop keyboard shortcuts
+
+On macOS, use **Command** (⌘) in place of **Ctrl**.
+
+| Shortcut | Action |
+| --- | --- |
+| Ctrl+O | Open a plot image. |
+| Ctrl+S | Export points from **all datasets** to CSV. Calibrate both axes, apply or revert pending calibration edits, and make sure there is at least one point. |
+| R | Start **Reject Points in Box**. With an image open, drag a box around unwanted points in the **active dataset**. That dataset must contain points. |
+| Ctrl+Z | Restore the last box of rejected points before switching datasets or adding a point. If there is no rejection to restore, remove the last point in the active dataset. |
+| Ctrl+Q | Quit the desktop app. |
 
 ## Four patent examples
 
